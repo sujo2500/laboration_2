@@ -20,6 +20,7 @@ body {
   justify-content: center;
   text-align: center;
   padding: 20px;
+  margin-bottom: 0px;
   background-color: #006090;
   color: white;
 }
@@ -31,6 +32,7 @@ body {
 
 
   body {
+    font-family: Arial, "times new roman", calibri, sans-serif;
     width: 100%;
     max-width: 480px;
   }
@@ -45,6 +47,7 @@ body {
     margin-bottom: 2%;
     background-color: #0568a5;
     color: white;
+    border: 0.5px solid #000000;
   }
 
   .intro {
@@ -54,12 +57,15 @@ body {
     justify-content: left;
     text-align: center;
     padding: 20px;
+    line-height: 1.5;
   }
 
 img {
     max-width: 100%;
     height: auto;
     display: block;
+    border:#000000;
+    border-size: 2px;
   
 }
 
@@ -69,6 +75,10 @@ img {
   align-items: center;
   justify-content: center;
   text-align: center;
+  padding: 5px;
+  border: 1px solid grey;
+  border-radius: 2px;
+  line-height: 1.5;
 }
 
 .techniques {
@@ -77,27 +87,38 @@ img {
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 20px;
+  padding: 25px;
+  padding-bottom: 10px;
   border-radius: 8px;
   background-color: white;
   color: #0568a5;
+  line-height: 1.5;
+}
+
+p.techniques-2 {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 25px;
+  border-radius: 8px;
+  background-color: white;
+  color: #000000;
+  line-height: 1.5;
 }
 
 .programming-languages {
   display: flex;
   flex-direction: row;
+  justify-content: center;
+  text-decoration: none;
+  list-style: none;
   justify-content: space-between;
-  margin: 0%;
-    list-style-type: none;
-    background-color: #0568a5;
-    padding: 4%;
+  margin: 0rem;
+  padding: 4%;
+  background-color: #0568a5;
+  color: white;
   }
 
-  li {
-    display: flex;
-    justify-content: space-between;
-    color: white;
-  }
 
   .consume {
     display: flex;
@@ -116,9 +137,19 @@ img {
     justify-content: center;
     text-align: center;
     padding: 20px;
+    line-height: 1.5;
   }
 }
 
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  background-color: aliceblue;
+}
 
 
 /* Styles for desktop devices */
