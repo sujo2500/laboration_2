@@ -45,10 +45,11 @@ body {
     font-size: 200%;
     padding: 8%;
     margin-bottom: 2%;
-    background-color: #0568a5;
+    background-color: #006090;
     color: white;
     border: 0.5px solid #000000;
   }
+
 
   .intro {
     display: flex;
@@ -81,6 +82,9 @@ img {
   line-height: 1.5;
 }
 
+.perfect {
+  color: black;
+}
 .techniques {
   display: flex;
   flex-direction: column;
@@ -89,9 +93,10 @@ img {
   text-align: center;
   padding: 25px;
   padding-bottom: 10px;
+
   border-radius: 8px;
-  background-color: white;
-  color: #0568a5;
+  background-color: aliceblue;
+  color: black;
   line-height: 1.5;
 }
 
@@ -100,12 +105,42 @@ p.techniques-2 {
   flex-direction: column;
   text-align: center;
   padding: 25px;
+  margin: 0px;
   border-radius: 8px;
-  background-color: white;
+  border: 1px solid aliceblue;
+  background-color: aliceblue;
   color: #000000;
   line-height: 1.5;
 }
 
+.div-techniques {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 0px;
+  padding: 4%;
+  border-radius: 1px;
+  background-color: #006090;
+  
+}
+
+.techniques {
+  background-color: #006090;
+  margin: 0px;
+}
+.short-time {
+  display: box;
+  align-items: center;
+  margin: 0px;
+  padding: 0%;
+  background-color: #006090;
+  justify-content: center;
+  text-align: center;
+  color: aliceblue;
+  line-height: 1.5;
+}
 .programming-languages {
   display: flex;
   flex-direction: row;
@@ -115,11 +150,19 @@ p.techniques-2 {
   justify-content: space-between;
   margin: 0rem;
   padding: 4%;
-  background-color: #0568a5;
+  background-color: #006090;
   color: white;
   }
 
-
+.skräddarsydd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  border: 2px solid #006090;
+}
   .consume {
     display: flex;
     flex-direction: column;
@@ -155,4 +198,160 @@ footer {
 /* Styles for desktop devices */
 @media (min-width: 769px) {
 
+  nav {
+    background-color: aliceblue;
+
+  }
+    body {
+    background-color: aliceblue;
+  }
+
+.upper-color {
+  padding: 10px;
+  margin: 10px;
+  background-color: #006090; radius: 5px;
+}
+  h1 {
+    color: rgb(255, 255, 255);
+  }
+
+  p.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.5;
+    color: white;
+  }
+
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(9, 60, 104);
+    border:#000000 1px solid;
+  }
+
+  .project-picture {
+    width: 600px;
+    height: auto;
+    border-radius: 10% ; 
+  }
+
+  .Future-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5px;
+    color: rgb(9, 60, 104);
+    padding-top: 20px;
+    border-radius: 5px;
+    border-color: rgba(128, 128, 128, 0.674);
+    line-height: 1.5;
+  }
+
+  .Marie {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    
+    text-align: center;
+    padding: 20px;
+    line-height: 1.5;
+    padding: 20px;
+    line-height: 1.5;
+    border: 1px solid #000000;
+  }
+
+  .div-techniques {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5%;
+    border-radius: 1px;
+    background-color: rgb(9, 60, 104);
+    color: white;
+  }
+
+
+  .programming-languages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    justify-content: space-between;
+    margin-left: 7rem;
+    margin-right: 7rem;;
+    padding: 1rem 0;
+
+}
+
+.programming-languages li {
+  font-weight: 700;
+  color: white;
+   background-color: rgb(9, 60, 104);
+  padding: 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+
+
+.div-consume {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2%;
+    text-align: center;
+    border-radius: 1px;
+     background-color: rgb(9, 60, 104);
+    color: white;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto;
+    display: block;
+    border: 1px solid #000000;
+  }
+  .div-project {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:space-between;
+    text-align: center;
+    margin-inline: auto;
+    padding: 20px;
+    line-height: 1.5;
+  }
+
+  .div-project img {
+    min-width: 500px;
+  }
+
+  .div-project-2 {
+    display: block;
+    align-items: center;
+    justify-content: center;
+  }
+
+footer {
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+  }
+
+  h3 {
+    text-decoration: underline;
+  }
 }
