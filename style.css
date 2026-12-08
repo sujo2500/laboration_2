@@ -198,6 +198,12 @@ footer {
 /* Styles for desktop devices */
 @media (min-width: 769px) {
 
+  .head-wrap {
+    display: flex;
+    flex-direction: column;
+    margin-top: 0%;
+  }
+
   nav {
     background-color: aliceblue;
 
@@ -229,16 +235,16 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
+    padding: 5%;
     text-align: center;
     background-color: rgb(9, 60, 104);
     border:#000000 1px solid;
   }
 
   .project-picture {
-    width: 600px;
+    width: 500px;
     height: auto;
-    border-radius: 10% ; 
   }
 
   .Future-1 {
@@ -284,13 +290,12 @@ footer {
 
   .programming-languages {
     display: flex;
-    flex-wrap: wrap;
+    background-color:rgb(9, 60, 104);
+    margin: 0;
+    padding-left: 20%;
+    padding-right: 20%;
     justify-content: center;
-    list-style: none;
     justify-content: space-between;
-    margin-left: 7rem;
-    margin-right: 7rem;;
-    padding: 1rem 0;
 
 }
 
@@ -298,8 +303,7 @@ footer {
   font-weight: 700;
   color: white;
    background-color: rgb(9, 60, 104);
-  padding: 1rem;
-  border-radius: 999px;
+  padding-bottom: 4%;
   cursor: pointer;
 }
 
@@ -319,15 +323,14 @@ footer {
 
   img {
     max-width: 100%;
-    height: auto;
-    margin: 1rem auto;
-    display: block;
-    border: 1px solid #000000;
   }
+
+  
   .div-project {
     display: flex;
     flex-direction: row;
     align-items: center;
+    gap: 40px;
     justify-content:space-between;
     text-align: center;
     margin-inline: auto;
