@@ -198,11 +198,31 @@ footer {
 /* Styles for desktop devices */
 @media (min-width: 769px) {
 
-  .head-wrap {
-    display: flex;
-    flex-direction: column;
-    margin-top: 0%;
-  }
+main {
+  max-width: 1000px;
+  margin: 15px auto;
+}
+
+header {
+  background: linear-gradient(160deg, rgb(9, 60, 104), #006090);
+  padding: 70px 20px;
+}
+
+header h1 {
+  font-size: 300%;
+  padding-bottom: 4%;
+}
+
+.project-picture {
+  width: 450px;
+  border-radius: 12px;
+  box-shadow: 
+}
+
+.intro {
+  padding-top: 2%;
+  max-width: 500px;
+}
 
   nav {
     background-color: aliceblue;
@@ -263,16 +283,13 @@ footer {
 
   .Marie {
     display: flex;
-    width: 100%;
-    flex-direction: column;
+    width: 90%;
+    justify-content: space-between;
+    flex-direction: row;
+    padding-bottom: 5%;
     align-items: center;
     
     text-align: center;
-    padding: 20px;
-    line-height: 1.5;
-    padding: 20px;
-    line-height: 1.5;
-    border: 1px solid #000000;
   }
 
   .div-techniques {
