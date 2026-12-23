@@ -1,0 +1,167 @@
+/* Styles for mobile devices */
+@media (max-width: 768px) {
+
+
+  body {
+    width: 100%;
+    max-width: 480px;
+  }
+
+
+
+  h1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 200%;
+    padding: 8%;
+    margin-bottom: 2%;
+    background-color: #006090;
+    color: white;
+    border: 0.5px solid #000000;
+  }
+
+
+  .intro {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: left;
+    text-align: left;
+    padding: 20px;
+    line-height: 1.5;
+  }
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #000000;
+  
+}
+
+.Future-1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 5px;
+  padding-top: 20px;
+  border: 1px solid grey;
+  border-radius: 2px;
+  line-height: 1.5;
+}
+
+.perfect {
+  color: black;
+}
+.techniques {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  padding-bottom: 10px;
+
+  border-radius: 8px;
+  background-color: aliceblue;
+  color: black;
+  line-height: 1.5;
+}
+
+p.techniques-2 {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 25px;
+  margin: 0px;
+  border-radius: 8px;
+  border: 1px solid aliceblue;
+  background-color: aliceblue;
+  color: #000000;
+  line-height: 1.5;
+}
+
+.div-techniques {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 0px;
+  padding: 4%;
+  border-radius: 1px;
+  background-color: #006090;
+  
+}
+
+.techniques {
+  background-color: #006090;
+  margin: 0px;
+}
+.short-time {
+  display: box;
+  align-items: center;
+  margin: 0px;
+  padding: 0%;
+  background-color: #006090;
+  justify-content: center;
+  text-align: center;
+  color: aliceblue;
+  line-height: 1.5;
+}
+.programming-languages {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  text-decoration: none;
+  list-style: none;
+  justify-content: space-between;
+  margin: 0rem;
+  padding: 4%;
+  background-color: #006090;
+  color: white;
+  }
+
+.skräddarsydd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  border: 2px solid #006090;
+}
+  .consume {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #006090;
+  }
+
+  .Project {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.5;
+  }
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  background-color: aliceblue;
+}
